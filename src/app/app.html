@@ -1,0 +1,20 @@
+<h1>STOPWATCH APP</h1>
+
+<p>{{ formattedTime }}</p>
+
+<div class="buttons">
+  <button (click)="start()">Start</button>
+  <button (click)="stop()">Stop</button>
+  <button (click)="reset()">Reset</button>
+  <button (click)="lap()">Lap</button>
+</div>
+
+<div class="laps" *ngIf="laps.length > 0">
+  <h2>Laps</h2>
+  <ul>
+    <li *ngFor="let lap of laps; let i = index">
+      <span class="lap-number">#{{ i + 1 }}</span>
+      <span class="lap-time">{{ lap }}</span>
+    </li>
+  </ul>
+</div>
